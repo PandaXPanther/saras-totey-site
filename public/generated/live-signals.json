@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:40:50.233Z",
+  "generated_at": "2026-11-30T17:38:27.797Z",
   "cards": [
     {
       "k": "CounterSnipe commits",
@@ -18,17 +18,17 @@
     },
     {
       "k": "Hyperliquid cohort · top-5 30d ROI",
-      "v": "+218.9%",
+      "v": "+203.3%",
       "foot": "Recomputed from seed_wallets.json + Hyperliquid leaderboard API"
     },
     {
       "k": "Days since CounterSnipe live",
-      "v": "197",
+      "v": "198",
       "foot": "Since May 16, 2026"
     },
     {
       "k": "Days since last commit",
-      "v": "123",
+      "v": "124",
       "foot": "Across the three-repo fleet"
     }
   ],
