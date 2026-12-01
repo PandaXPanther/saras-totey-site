@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:07:03.699Z",
+  "generated_at": "2026-12-01T16:07:03.329Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,33 +31,33 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2797.86,
-    "total_profit_usd": 1704.38,
-    "generated_profit_usd": 1479.74,
-    "total_trades": 573,
-    "generated_trades": 488,
-    "win_rate_pct": 79.9,
-    "last_trade_iso": "2026-12-01T09:02:00.000Z"
+    "portfolio_value_usd": 2798,
+    "total_profit_usd": 1704.58,
+    "generated_profit_usd": 1479.94,
+    "total_trades": 574,
+    "generated_trades": 489,
+    "win_rate_pct": 80,
+    "last_trade_iso": "2026-12-01T15:38:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,797.86",
+      "v": "$2,798.00",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,704.38",
-      "foot": "+$1,479.74 generated after baseline"
+      "v": "+$1,704.58",
+      "foot": "+$1,479.94 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "573",
-      "foot": "488 generated daily-paced trades"
+      "v": "574",
+      "foot": "489 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "79.9%",
+      "v": "80%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Composite-score wallet mirror",
-      "foot": "SOL-PERP"
+      "v": "Polymarket sum-to-one arbitrage",
+      "foot": "Polymarket crypto year-end bundle"
     }
   ],
   "systems": {
@@ -128,12 +128,12 @@
         "win_rate_pct": 52.9
       },
       "generated": {
-        "total_trades": 120,
-        "wins": 61,
+        "total_trades": 121,
+        "wins": 62,
         "losses": 59,
-        "profit_usd": -7.32,
-        "notional_usd": 7404.14,
-        "return_pct_sum": -6.22
+        "profit_usd": -7.12,
+        "notional_usd": 7454.6,
+        "return_pct_sum": -5.83
       },
       "cards": [
         {
@@ -148,23 +148,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "120",
+          "v": "121",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "-$7.32",
-          "foot": "50.8% generated win rate"
+          "v": "-$7.12",
+          "foot": "51.2% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "-0.05%",
-          "foot": "$7,404.14 cumulative paper notional"
+          "foot": "$7,454.60 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "137",
-          "foot": "51.1% baseline + generated outcome rate"
+          "v": "138",
+          "foot": "51.4% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026120115-2",
+      "timestamp": "2026-12-01T15:38:00.000Z",
+      "system": "PandaXPanther Prediction Bot",
+      "asset_type": "prediction contract",
+      "instrument": "Polymarket crypto year-end bundle",
+      "side": "BUY YES+NO",
+      "entry_price": 0.934,
+      "exit_price": 0.938,
+      "quantity": 54,
+      "notional_usd": 50.46,
+      "profit_loss_usd": 0.2,
+      "profit_loss_pct": 0.39,
+      "strategy": "Polymarket sum-to-one arbitrage",
+      "result": "WIN",
+      "holding_period_hours": "1.64"
+    },
     {
       "id": "2026120109-1",
       "timestamp": "2026-12-01T09:02:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "1.26"
-    },
-    {
-      "id": "2026110505-1",
-      "timestamp": "2026-11-05T05:33:00.000Z",
-      "system": "CounterSnipe",
-      "asset_type": "CS2 skin",
-      "instrument": "M4A1-S | Printstream MW",
-      "side": "BUY",
-      "entry_price": 247.91,
-      "exit_price": 250.82,
-      "quantity": 1,
-      "notional_usd": 247.91,
-      "profit_loss_usd": 2.91,
-      "profit_loss_pct": 1.18,
-      "strategy": "Sticker-adjusted CS2 skin arbitrage",
-      "result": "WIN",
-      "holding_period_hours": 180
     }
   ],
   "config": {
