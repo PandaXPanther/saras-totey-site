@@ -1,32 +1,26 @@
 import { expect, test } from 'playwright/test';
 
-const stats = 'https://api.chess.com/pub/player/skibidisarz/stats';
-
-test('the Bots page refreshes the public chess ratings', async ({ page }) => {
-  let requests = 0;
-  await page.clock.install();
-  await page.route(stats, (route) => {
-    requests++;
-    return route.fulfill({
-      json: { chess_blitz: { last: { rating: requests === 1 ? 1717 : 1722 } }, chess_bullet: { last: { rating: 1873 } } },
-      headers: { 'Access-Control-Allow-Origin': '*' },
-    });
-  });
+test('Misc shows a dated chess rating snapshot', async ({ page }) => {
   await page.goto('/misc');
   const chess = page.getByRole('region', { name: 'Chess ratings' });
-  await expect(chess).toContainText('1,717');
+  await expect(chess).toContainText('Blitz');
+  await expect(chess).toContainText('1,810');
+  await expect(chess).toContainText('Bullet');
   await expect(chess).toContainText('1,873');
-  await expect(chess).not.toContainText('Rapid');
-  await expect(chess.getByRole('link', { name: 'View my games' })).toHaveAttribute('href', 'https://www.chess.com/member/skibidisarz');
-  await page.clock.fastForward(61_000);
-  await expect(chess).toContainText('1,722');
-  expect(requests).toBe(2);
+  await expect(chess.locator('time')).toHaveAttribute('datetime', '2026-11-30');
 });
 
-test('the Chess.com profile remains usable if the ratings feed is unavailable', async ({ page }) => {
-  await page.route(stats, (route) => route.abort());
-  await page.goto('/misc');
+test('the ratings panel exposes no account link or browser request to Chess.com', async ({ page }) => {
+  const chessRequests = [];
+  await page.clock.install();
+  await page.route(/^https:\/\/(?:[^/]+\.)?chess\.com\//i, (route) => {
+    chessRequests.push(route.request().resourceType());
+    return route.abort();
+  });
+  await page.goto('/misc#chess');
   const chess = page.getByRole('region', { name: 'Chess ratings' });
-  await expect(chess).toContainText('Ratings are temporarily unavailable.');
-  await expect(chess.getByRole('link', { name: 'View my games' })).toBeVisible();
+  await expect(chess).toContainText('1,810');
+  await expect(chess.getByRole('link')).toHaveCount(0);
+  await page.clock.fastForward(61_000);
+  expect(chessRequests).toEqual([]);
 });

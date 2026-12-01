@@ -834,8 +834,7 @@ section[id] { scroll-margin-top: 8px; }
   background: radial-gradient(ellipse at 100% 0%, #6f463c80, transparent 83%), #2c202a;
 }
 .chess-panel .folio-kicker { color: #f2bf99; margin: 0 0 9px; }
-.chess-panel h2 { font-size: clamp(29px, 4vw, 51px); margin-bottom: 16px; }
-.chess-panel .folio-link { color: #f2bf99; }
+.chess-panel h2 { font-size: clamp(29px, 4vw, 51px); margin-bottom: 0; }
 .chess-panel__ratings dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin: 0 0 10px; }
 .chess-panel__ratings dl div { min-width: 0; border-top: 1px solid #d6a57c60; padding: 8px 3px 0; }
 .chess-panel__ratings dt, .chess-panel__ratings :is(p, time) { color: #e3c9c7; font-size: 13px; }

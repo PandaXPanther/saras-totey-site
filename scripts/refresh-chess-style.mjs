@@ -2,8 +2,9 @@ import { writeFile } from 'node:fs/promises';
 import { Chess } from 'chess.js';
 import { fitPreferences, moveFeatures, moveKey, positionKey } from '../src/chess/model.js';
 
-const username = 'skibidisarz';
-const url = 'https://api.chess.com/pub/player/' + username;
+const username = process.env.CHESS_COM_USERNAME?.trim().toLowerCase();
+if (!username) throw new Error('Set CHESS_COM_USERNAME to refresh the chess training profile.');
+const url = 'https://api.chess.com/pub/player/' + encodeURIComponent(username);
 const headers = { 'User-Agent': 'sarastotey.com portfolio chess (public game history)' };
 
 async function getJson(endpoint) {
@@ -55,6 +56,6 @@ for (const archive of archives) {
 }
 
 if (!games || !examples.length) throw new Error('No rated standard games were available');
-const profile = { username, games, formats, examples: examples.length, weights: fitPreferences(examples), openings, openingMoves };
+const profile = { games, formats, examples: examples.length, weights: fitPreferences(examples), openings, openingMoves };
 await writeFile(new URL('../src/chess/profile.json', import.meta.url), JSON.stringify(profile) + '\n');
 console.log('Fitted %d decision positions from %d rated games (%s).', examples.length, games, JSON.stringify(formats));

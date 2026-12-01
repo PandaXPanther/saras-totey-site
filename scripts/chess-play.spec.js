@@ -120,15 +120,11 @@ async function moveCoordinates(page, from, to) {
   }));
 }
 
-test('chess teaser uses gameplay copy and shows live ratings before the challenge', async ({ page }) => {
-  await page.route('**/pub/player/skibidisarz/stats', (route) => route.fulfill({
-    json: { chess_blitz: { last: { rating: 1717 } }, chess_bullet: { last: { rating: 1873 } } },
-    headers: { 'Access-Control-Allow-Origin': '*' },
-  }));
+test('chess teaser uses gameplay copy and shows ratings before the challenge', async ({ page }) => {
   await page.goto('/misc#chess');
   const chess = page.locator('#chess');
   await expect(chess.getByRole('region').first()).toHaveAccessibleName('Chess ratings');
-  await expect(chess).toContainText('1,717');
+  await expect(chess).toContainText('1,810');
   await expect(chess).toContainText('1,873');
   await expect(chess).toContainText('trained off my gameplay');
   await expect(chess).toContainText('Custom Saras engine');
