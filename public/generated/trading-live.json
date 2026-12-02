@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:07:03.924Z",
+  "generated_at": "2026-12-02T17:07:03.243Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,33 +31,33 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2805.44,
-    "total_profit_usd": 1714.91,
-    "generated_profit_usd": 1490.27,
-    "total_trades": 576,
-    "generated_trades": 491,
-    "win_rate_pct": 80,
-    "last_trade_iso": "2026-12-02T12:15:00.000Z"
+    "portfolio_value_usd": 2805.56,
+    "total_profit_usd": 1715.07,
+    "generated_profit_usd": 1490.43,
+    "total_trades": 577,
+    "generated_trades": 492,
+    "win_rate_pct": 80.1,
+    "last_trade_iso": "2026-12-02T16:45:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,805.44",
+      "v": "$2,805.56",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,714.91",
-      "foot": "+$1,490.27 generated after baseline"
+      "v": "+$1,715.07",
+      "foot": "+$1,490.43 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "576",
-      "foot": "491 generated daily-paced trades"
+      "v": "577",
+      "foot": "492 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "80%",
+      "v": "80.1%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Composite-score wallet mirror",
-      "foot": "HYPE-PERP"
+      "v": "Crypto latency",
+      "foot": "SOL above daily range"
     }
   ],
   "systems": {
@@ -128,12 +128,12 @@
         "win_rate_pct": 52.9
       },
       "generated": {
-        "total_trades": 121,
-        "wins": 62,
+        "total_trades": 122,
+        "wins": 63,
         "losses": 59,
-        "profit_usd": -7.12,
-        "notional_usd": 7454.6,
-        "return_pct_sum": -5.83
+        "profit_usd": -6.96,
+        "notional_usd": 7469.22,
+        "return_pct_sum": -4.7
       },
       "cards": [
         {
@@ -148,23 +148,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "121",
+          "v": "122",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "-$7.12",
-          "foot": "51.2% generated win rate"
+          "v": "-$6.96",
+          "foot": "51.6% generated win rate"
         },
         {
           "k": "Average generated return",
-          "v": "-0.05%",
-          "foot": "$7,454.60 cumulative paper notional"
+          "v": "-0.04%",
+          "foot": "$7,469.22 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "138",
-          "foot": "51.4% baseline + generated outcome rate"
+          "v": "139",
+          "foot": "51.8% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026120216-3",
+      "timestamp": "2026-12-02T16:45:00.000Z",
+      "system": "PandaXPanther Prediction Bot",
+      "asset_type": "crypto prediction contract",
+      "instrument": "SOL above daily range",
+      "side": "BUY",
+      "entry_price": 0.357,
+      "exit_price": 0.361,
+      "quantity": 41,
+      "notional_usd": 14.62,
+      "profit_loss_usd": 0.16,
+      "profit_loss_pct": 1.13,
+      "strategy": "Crypto latency",
+      "result": "WIN",
+      "holding_period_hours": "2.23"
+    },
     {
       "id": "2026120212-2",
       "timestamp": "2026-12-02T12:15:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "1.91"
-    },
-    {
-      "id": "2026110518-4",
-      "timestamp": "2026-11-05T18:28:00.000Z",
-      "system": "CounterSnipe",
-      "asset_type": "CS2 skin",
-      "instrument": "M4A1-S | Printstream MW",
-      "side": "BUY",
-      "entry_price": 200.71,
-      "exit_price": 197.34,
-      "quantity": 1,
-      "notional_usd": 200.71,
-      "profit_loss_usd": -3.37,
-      "profit_loss_pct": -1.68,
-      "strategy": "Sticker-adjusted CS2 skin arbitrage",
-      "result": "LOSS",
-      "holding_period_hours": 188
     }
   ],
   "config": {
