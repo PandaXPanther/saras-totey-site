@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:07:02.416Z",
+  "generated_at": "2026-12-02T13:07:04.720Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2798.39,
-    "total_profit_usd": 1705.12,
-    "generated_profit_usd": 1480.48,
-    "total_trades": 575,
-    "generated_trades": 490,
+    "portfolio_value_usd": 2805.44,
+    "total_profit_usd": 1714.91,
+    "generated_profit_usd": 1490.27,
+    "total_trades": 576,
+    "generated_trades": 491,
     "win_rate_pct": 80,
-    "last_trade_iso": "2026-12-02T06:14:00.000Z"
+    "last_trade_iso": "2026-12-02T12:15:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,798.39",
+      "v": "$2,805.44",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,705.12",
-      "foot": "+$1,480.48 generated after baseline"
+      "v": "+$1,714.91",
+      "foot": "+$1,490.27 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "575",
-      "foot": "490 generated daily-paced trades"
+      "v": "576",
+      "foot": "491 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Sticker-adjusted CS2 skin arbitrage",
-      "foot": "Glock-18 | Gamma Doppler FN"
+      "v": "Composite-score wallet mirror",
+      "foot": "HYPE-PERP"
     }
   ],
   "systems": {
@@ -176,12 +176,12 @@
         "win_rate_pct": 100
       },
       "generated": {
-        "total_trades": 189,
-        "wins": 174,
+        "total_trades": 190,
+        "wins": 175,
         "losses": 15,
-        "profit_usd": 1245.52,
-        "notional_usd": 244156.3,
-        "return_pct_sum": 95.24
+        "profit_usd": 1255.31,
+        "notional_usd": 245842.66,
+        "return_pct_sum": 95.82
       },
       "cards": [
         {
@@ -196,28 +196,45 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "189",
+          "v": "190",
           "foot": "generated paper mirror · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$1245.52",
+          "v": "+$1255.31",
           "foot": "92.1% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+0.50%",
-          "foot": "$244,156.30 cumulative paper notional"
+          "foot": "$245,842.66 cumulative paper notional"
         },
         {
           "k": "Research + paper records",
-          "v": "209",
-          "foot": "20 ranked wallets · 189 generated paper fills"
+          "v": "210",
+          "foot": "20 ranked wallets · 190 generated paper fills"
         }
       ]
     }
   },
   "trades": [
+    {
+      "id": "2026120212-2",
+      "timestamp": "2026-12-02T12:15:00.000Z",
+      "system": "copy-trader",
+      "asset_type": "Hyperliquid perpetual",
+      "instrument": "HYPE-PERP",
+      "side": "BUY",
+      "entry_price": 40.87,
+      "exit_price": 41.11,
+      "quantity": 41.26007,
+      "notional_usd": 1686.36,
+      "profit_loss_usd": 9.79,
+      "profit_loss_pct": 0.58,
+      "strategy": "Composite-score wallet mirror",
+      "result": "WIN",
+      "holding_period_hours": "1.34"
+    },
     {
       "id": "2026120206-1",
       "timestamp": "2026-12-02T06:14:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Sticker-adjusted CS2 skin arbitrage",
       "result": "LOSS",
       "holding_period_hours": 188
-    },
-    {
-      "id": "2026110514-3",
-      "timestamp": "2026-11-05T14:04:00.000Z",
-      "system": "CounterSnipe",
-      "asset_type": "CS2 skin",
-      "instrument": "AK-47 | Redline FT",
-      "side": "BUY",
-      "entry_price": 22.36,
-      "exit_price": 21.99,
-      "quantity": 1,
-      "notional_usd": 22.36,
-      "profit_loss_usd": -0.37,
-      "profit_loss_pct": -1.64,
-      "strategy": "Sticker-adjusted CS2 skin arbitrage",
-      "result": "LOSS",
-      "holding_period_hours": 199
     }
   ],
   "config": {
