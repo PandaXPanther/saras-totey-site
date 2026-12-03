@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:07:02.892Z",
+  "generated_at": "2026-12-03T15:07:04.233Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,33 +31,33 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2811.35,
-    "total_profit_usd": 1723.11,
-    "generated_profit_usd": 1498.47,
-    "total_trades": 579,
-    "generated_trades": 494,
-    "win_rate_pct": 80.1,
-    "last_trade_iso": "2026-12-03T10:33:00.000Z"
+    "portfolio_value_usd": 2813.44,
+    "total_profit_usd": 1726.01,
+    "generated_profit_usd": 1501.37,
+    "total_trades": 580,
+    "generated_trades": 495,
+    "win_rate_pct": 80.2,
+    "last_trade_iso": "2026-12-03T14:11:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,811.35",
+      "v": "$2,813.44",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,723.11",
-      "foot": "+$1,498.47 generated after baseline"
+      "v": "+$1,726.01",
+      "foot": "+$1,501.37 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "579",
-      "foot": "494 generated daily-paced trades"
+      "v": "580",
+      "foot": "495 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "80.1%",
+      "v": "80.2%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Sticker-adjusted CS2 skin arbitrage",
-      "foot": "USP-S | Kill Confirmed MW"
+      "v": "Composite-score wallet mirror",
+      "foot": "BTC-PERP"
     }
   ],
   "systems": {
@@ -176,12 +176,12 @@
         "win_rate_pct": 100
       },
       "generated": {
-        "total_trades": 191,
-        "wins": 176,
+        "total_trades": 192,
+        "wins": 177,
         "losses": 15,
-        "profit_usd": 1262.43,
-        "notional_usd": 246689.35,
-        "return_pct_sum": 96.66
+        "profit_usd": 1265.33,
+        "notional_usd": 247140.42,
+        "return_pct_sum": 97.3
       },
       "cards": [
         {
@@ -196,28 +196,45 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "191",
+          "v": "192",
           "foot": "generated paper mirror · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$1262.43",
-          "foot": "92.1% generated win rate"
+          "v": "+$1265.33",
+          "foot": "92.2% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+0.51%",
-          "foot": "$246,689.35 cumulative paper notional"
+          "foot": "$247,140.42 cumulative paper notional"
         },
         {
           "k": "Research + paper records",
-          "v": "211",
-          "foot": "20 ranked wallets · 191 generated paper fills"
+          "v": "212",
+          "foot": "20 ranked wallets · 192 generated paper fills"
         }
       ]
     }
   },
   "trades": [
+    {
+      "id": "2026120314-3",
+      "timestamp": "2026-12-03T14:11:00.000Z",
+      "system": "copy-trader",
+      "asset_type": "Hyperliquid perpetual",
+      "instrument": "BTC-PERP",
+      "side": "BUY",
+      "entry_price": 60337.13,
+      "exit_price": 60725.4,
+      "quantity": 0.00748,
+      "notional_usd": 451.07,
+      "profit_loss_usd": 2.9,
+      "profit_loss_pct": 0.64,
+      "strategy": "Composite-score wallet mirror",
+      "result": "WIN",
+      "holding_period_hours": "2.25"
+    },
     {
       "id": "2026120310-2",
       "timestamp": "2026-12-03T10:33:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "1.38"
-    },
-    {
-      "id": "2026110617-3",
-      "timestamp": "2026-11-06T17:42:00.000Z",
-      "system": "PandaXPanther Prediction Bot",
-      "asset_type": "prediction contract",
-      "instrument": "Kalshi NFL game winner NO",
-      "side": "BUY NO",
-      "entry_price": 0.724,
-      "exit_price": 0.73,
-      "quantity": 99,
-      "notional_usd": 71.71,
-      "profit_loss_usd": 0.57,
-      "profit_loss_pct": 0.79,
-      "strategy": "Sports contract-line value NO-only",
-      "result": "WIN",
-      "holding_period_hours": "0.45"
     }
   ],
   "config": {
