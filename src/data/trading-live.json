@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:07:02.658Z",
+  "generated_at": "2026-12-04T07:07:03.799Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2813.85,
-    "total_profit_usd": 1726.58,
-    "generated_profit_usd": 1501.94,
-    "total_trades": 581,
-    "generated_trades": 496,
+    "portfolio_value_usd": 2819.01,
+    "total_profit_usd": 1733.75,
+    "generated_profit_usd": 1509.11,
+    "total_trades": 582,
+    "generated_trades": 497,
     "win_rate_pct": 80.2,
-    "last_trade_iso": "2026-12-03T17:54:00.000Z"
+    "last_trade_iso": "2026-12-04T06:15:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,813.85",
+      "v": "$2,819.01",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,726.58",
-      "foot": "+$1,501.94 generated after baseline"
+      "v": "+$1,733.75",
+      "foot": "+$1,509.11 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "581",
-      "foot": "496 generated daily-paced trades"
+      "v": "582",
+      "foot": "497 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Crypto latency",
-      "foot": "ETH above weekly range"
+      "v": "Composite-score wallet mirror",
+      "foot": "SOL-PERP"
     }
   ],
   "systems": {
@@ -176,12 +176,12 @@
         "win_rate_pct": 100
       },
       "generated": {
-        "total_trades": 192,
-        "wins": 177,
+        "total_trades": 193,
+        "wins": 178,
         "losses": 15,
-        "profit_usd": 1265.33,
-        "notional_usd": 247140.42,
-        "return_pct_sum": 97.3
+        "profit_usd": 1272.5,
+        "notional_usd": 248600.9,
+        "return_pct_sum": 97.79
       },
       "cards": [
         {
@@ -196,28 +196,45 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "192",
+          "v": "193",
           "foot": "generated paper mirror · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$1265.33",
+          "v": "+$1272.50",
           "foot": "92.2% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+0.51%",
-          "foot": "$247,140.42 cumulative paper notional"
+          "foot": "$248,600.90 cumulative paper notional"
         },
         {
           "k": "Research + paper records",
-          "v": "212",
-          "foot": "20 ranked wallets · 192 generated paper fills"
+          "v": "213",
+          "foot": "20 ranked wallets · 193 generated paper fills"
         }
       ]
     }
   },
   "trades": [
+    {
+      "id": "2026120406-1",
+      "timestamp": "2026-12-04T06:15:00.000Z",
+      "system": "copy-trader",
+      "asset_type": "Hyperliquid perpetual",
+      "instrument": "SOL-PERP",
+      "side": "BUY",
+      "entry_price": 167.37,
+      "exit_price": 168.19,
+      "quantity": 8.72614,
+      "notional_usd": 1460.48,
+      "profit_loss_usd": 7.17,
+      "profit_loss_pct": 0.49,
+      "strategy": "Composite-score wallet mirror",
+      "result": "WIN",
+      "holding_period_hours": "1.96"
+    },
     {
       "id": "2026120317-4",
       "timestamp": "2026-12-03T17:54:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Sports contract-line value NO-only",
       "result": "WIN",
       "holding_period_hours": "0.83"
-    },
-    {
-      "id": "2026110712-2",
-      "timestamp": "2026-11-07T12:33:00.000Z",
-      "system": "PandaXPanther Prediction Bot",
-      "asset_type": "prediction contract",
-      "instrument": "Kalshi NFL game winner NO",
-      "side": "BUY NO",
-      "entry_price": 0.682,
-      "exit_price": 0.674,
-      "quantity": 119,
-      "notional_usd": 81.15,
-      "profit_loss_usd": -0.92,
-      "profit_loss_pct": -1.14,
-      "strategy": "Sports contract-line value NO-only",
-      "result": "LOSS",
-      "holding_period_hours": "0.44"
     }
   ],
   "config": {
