@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:07:03.133Z",
+  "generated_at": "2026-12-05T09:07:04.265Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2819.01,
-    "total_profit_usd": 1732.79,
-    "generated_profit_usd": 1508.15,
-    "total_trades": 584,
-    "generated_trades": 499,
+    "portfolio_value_usd": 2820.28,
+    "total_profit_usd": 1734.55,
+    "generated_profit_usd": 1509.91,
+    "total_trades": 585,
+    "generated_trades": 500,
     "win_rate_pct": 80,
-    "last_trade_iso": "2026-12-04T16:38:00.000Z"
+    "last_trade_iso": "2026-12-05T08:22:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,819.01",
+      "v": "$2,820.28",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,732.79",
-      "foot": "+$1,508.15 generated after baseline"
+      "v": "+$1,734.55",
+      "foot": "+$1,509.91 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "584",
-      "foot": "499 generated daily-paced trades"
+      "v": "585",
+      "foot": "500 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Polymarket sum-to-one arbitrage",
-      "foot": "Polymarket crypto year-end bundle"
+      "v": "Sticker-adjusted CS2 skin arbitrage",
+      "foot": "Glock-18 | Gamma Doppler FN"
     }
   ],
   "systems": {
@@ -80,12 +80,12 @@
         "win_rate_pct": 87.5
       },
       "generated": {
-        "total_trades": 182,
-        "wins": 154,
+        "total_trades": 183,
+        "wins": 155,
         "losses": 28,
-        "profit_usd": 242.52,
-        "notional_usd": 16841.53,
-        "return_pct_sum": 234.03
+        "profit_usd": 244.28,
+        "notional_usd": 16934.56,
+        "return_pct_sum": 235.92
       },
       "cards": [
         {
@@ -100,23 +100,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "182",
+          "v": "183",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$242.52",
-          "foot": "84.6% generated win rate"
+          "v": "+$244.28",
+          "foot": "84.7% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+1.29%",
-          "foot": "$16,841.53 cumulative paper notional"
+          "foot": "$16,934.56 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "230",
-          "foot": "85.2% baseline + generated outcome rate"
+          "v": "231",
+          "foot": "85.3% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026120508-1",
+      "timestamp": "2026-12-05T08:22:00.000Z",
+      "system": "CounterSnipe",
+      "asset_type": "CS2 skin",
+      "instrument": "Glock-18 | Gamma Doppler FN",
+      "side": "BUY",
+      "entry_price": 93.03,
+      "exit_price": 94.79,
+      "quantity": 1,
+      "notional_usd": 93.03,
+      "profit_loss_usd": 1.76,
+      "profit_loss_pct": 1.89,
+      "strategy": "Sticker-adjusted CS2 skin arbitrage",
+      "result": "WIN",
+      "holding_period_hours": 200
+    },
     {
       "id": "2026120416-3",
       "timestamp": "2026-12-04T16:38:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Sports contract-line value NO-only",
       "result": "LOSS",
       "holding_period_hours": "0.26"
-    },
-    {
-      "id": "2026110809-2",
-      "timestamp": "2026-11-08T09:13:00.000Z",
-      "system": "copy-trader",
-      "asset_type": "Hyperliquid perpetual",
-      "instrument": "ETH-PERP",
-      "side": "BUY",
-      "entry_price": 3509.87,
-      "exit_price": 3537.53,
-      "quantity": 0.52177,
-      "notional_usd": 1831.36,
-      "profit_loss_usd": 14.43,
-      "profit_loss_pct": 0.79,
-      "strategy": "Composite-score wallet mirror",
-      "result": "WIN",
-      "holding_period_hours": "2.29"
     }
   ],
   "config": {
