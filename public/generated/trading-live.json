@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:07:03.514Z",
+  "generated_at": "2026-12-08T18:07:04.655Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -32,12 +32,12 @@
   },
   "totals": {
     "portfolio_value_usd": 2864.49,
-    "total_profit_usd": 1788.53,
-    "generated_profit_usd": 1563.89,
-    "total_trades": 596,
-    "generated_trades": 511,
-    "win_rate_pct": 79.7,
-    "last_trade_iso": "2026-12-08T14:37:00.000Z"
+    "total_profit_usd": 1787.48,
+    "generated_profit_usd": 1562.84,
+    "total_trades": 597,
+    "generated_trades": 512,
+    "win_rate_pct": 79.6,
+    "last_trade_iso": "2026-12-08T17:43:00.000Z"
   },
   "cards": [
     {
@@ -47,17 +47,17 @@
     },
     {
       "k": "Total profit",
-      "v": "+$1,788.53",
-      "foot": "+$1,563.89 generated after baseline"
+      "v": "+$1,787.48",
+      "foot": "+$1,562.84 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "596",
-      "foot": "511 generated daily-paced trades"
+      "v": "597",
+      "foot": "512 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "79.7%",
+      "v": "79.6%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Sports contract-line value NO-only",
-      "foot": "Kalshi Fed decision NO"
+      "v": "Crypto latency",
+      "foot": "ETH above weekly range"
     }
   ],
   "systems": {
@@ -128,12 +128,12 @@
         "win_rate_pct": 52.9
       },
       "generated": {
-        "total_trades": 128,
+        "total_trades": 129,
         "wins": 65,
-        "losses": 63,
-        "profit_usd": -8.45,
-        "notional_usd": 7882.08,
-        "return_pct_sum": -7.92
+        "losses": 64,
+        "profit_usd": -9.5,
+        "notional_usd": 7957.4,
+        "return_pct_sum": -9.31
       },
       "cards": [
         {
@@ -148,23 +148,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "128",
+          "v": "129",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "-$8.45",
-          "foot": "50.8% generated win rate"
+          "v": "-$9.50",
+          "foot": "50.4% generated win rate"
         },
         {
           "k": "Average generated return",
-          "v": "-0.06%",
-          "foot": "$7,882.08 cumulative paper notional"
+          "v": "-0.07%",
+          "foot": "$7,957.40 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "145",
-          "foot": "51.0% baseline + generated outcome rate"
+          "v": "146",
+          "foot": "50.7% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026120817-4",
+      "timestamp": "2026-12-08T17:43:00.000Z",
+      "system": "PandaXPanther Prediction Bot",
+      "asset_type": "crypto prediction contract",
+      "instrument": "ETH above weekly range",
+      "side": "BUY",
+      "entry_price": 0.697,
+      "exit_price": 0.688,
+      "quantity": 108,
+      "notional_usd": 75.32,
+      "profit_loss_usd": -1.05,
+      "profit_loss_pct": -1.39,
+      "strategy": "Crypto latency",
+      "result": "LOSS",
+      "holding_period_hours": "1.93"
+    },
     {
       "id": "2026120814-3",
       "timestamp": "2026-12-08T14:37:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "2.11"
-    },
-    {
-      "id": "2026111205-1",
-      "timestamp": "2026-11-12T05:33:00.000Z",
-      "system": "copy-trader",
-      "asset_type": "Hyperliquid perpetual",
-      "instrument": "ETH-PERP",
-      "side": "BUY",
-      "entry_price": 3567.23,
-      "exit_price": 3577.34,
-      "quantity": 0.26517,
-      "notional_usd": 945.92,
-      "profit_loss_usd": 2.68,
-      "profit_loss_pct": 0.28,
-      "strategy": "Composite-score wallet mirror",
-      "result": "WIN",
-      "holding_period_hours": "1.96"
     }
   ],
   "config": {
