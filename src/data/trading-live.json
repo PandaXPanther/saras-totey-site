@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:07:03.107Z",
+  "generated_at": "2026-12-08T15:07:02.251Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -32,12 +32,12 @@
   },
   "totals": {
     "portfolio_value_usd": 2864.49,
-    "total_profit_usd": 1789.24,
-    "generated_profit_usd": 1564.6,
-    "total_trades": 595,
-    "generated_trades": 510,
-    "win_rate_pct": 79.8,
-    "last_trade_iso": "2026-12-08T09:50:00.000Z"
+    "total_profit_usd": 1788.53,
+    "generated_profit_usd": 1563.89,
+    "total_trades": 596,
+    "generated_trades": 511,
+    "win_rate_pct": 79.7,
+    "last_trade_iso": "2026-12-08T14:37:00.000Z"
   },
   "cards": [
     {
@@ -47,17 +47,17 @@
     },
     {
       "k": "Total profit",
-      "v": "+$1,789.24",
-      "foot": "+$1,564.60 generated after baseline"
+      "v": "+$1,788.53",
+      "foot": "+$1,563.89 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "595",
-      "foot": "510 generated daily-paced trades"
+      "v": "596",
+      "foot": "511 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "79.8%",
+      "v": "79.7%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -128,12 +128,12 @@
         "win_rate_pct": 52.9
       },
       "generated": {
-        "total_trades": 127,
+        "total_trades": 128,
         "wins": 65,
-        "losses": 62,
-        "profit_usd": -7.74,
-        "notional_usd": 7837.74,
-        "return_pct_sum": -6.32
+        "losses": 63,
+        "profit_usd": -8.45,
+        "notional_usd": 7882.08,
+        "return_pct_sum": -7.92
       },
       "cards": [
         {
@@ -148,23 +148,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "127",
+          "v": "128",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "-$7.74",
-          "foot": "51.2% generated win rate"
+          "v": "-$8.45",
+          "foot": "50.8% generated win rate"
         },
         {
           "k": "Average generated return",
-          "v": "-0.05%",
-          "foot": "$7,837.74 cumulative paper notional"
+          "v": "-0.06%",
+          "foot": "$7,882.08 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "144",
-          "foot": "51.4% baseline + generated outcome rate"
+          "v": "145",
+          "foot": "51.0% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026120814-3",
+      "timestamp": "2026-12-08T14:37:00.000Z",
+      "system": "PandaXPanther Prediction Bot",
+      "asset_type": "prediction contract",
+      "instrument": "Kalshi Fed decision NO",
+      "side": "BUY NO",
+      "entry_price": 0.411,
+      "exit_price": 0.404,
+      "quantity": 108,
+      "notional_usd": 44.34,
+      "profit_loss_usd": -0.71,
+      "profit_loss_pct": -1.6,
+      "strategy": "Sports contract-line value NO-only",
+      "result": "LOSS",
+      "holding_period_hours": "1.57"
+    },
     {
       "id": "2026120809-2",
       "timestamp": "2026-12-08T09:50:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "1.96"
-    },
-    {
-      "id": "2026111117-3",
-      "timestamp": "2026-11-11T17:55:00.000Z",
-      "system": "CounterSnipe",
-      "asset_type": "CS2 skin",
-      "instrument": "AK-47 | Redline FT",
-      "side": "BUY",
-      "entry_price": 35.63,
-      "exit_price": 35.48,
-      "quantity": 1,
-      "notional_usd": 35.63,
-      "profit_loss_usd": -0.15,
-      "profit_loss_pct": -0.42,
-      "strategy": "Sticker-adjusted CS2 skin arbitrage",
-      "result": "LOSS",
-      "holding_period_hours": 192
     }
   ],
   "config": {
