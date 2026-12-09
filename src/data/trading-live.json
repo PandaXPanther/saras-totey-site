@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:07:03.659Z",
+  "generated_at": "2026-12-09T13:07:04.356Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,33 +31,33 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2877.39,
-    "total_profit_usd": 1805.4,
-    "generated_profit_usd": 1580.76,
-    "total_trades": 599,
-    "generated_trades": 514,
-    "win_rate_pct": 79.6,
-    "last_trade_iso": "2026-12-09T08:57:00.000Z"
+    "portfolio_value_usd": 2877.77,
+    "total_profit_usd": 1805.93,
+    "generated_profit_usd": 1581.29,
+    "total_trades": 600,
+    "generated_trades": 515,
+    "win_rate_pct": 79.7,
+    "last_trade_iso": "2026-12-09T12:21:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,877.39",
+      "v": "$2,877.77",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,805.40",
-      "foot": "+$1,580.76 generated after baseline"
+      "v": "+$1,805.93",
+      "foot": "+$1,581.29 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "599",
-      "foot": "514 generated daily-paced trades"
+      "v": "600",
+      "foot": "515 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "79.6%",
+      "v": "79.7%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Composite-score wallet mirror",
-      "foot": "SOL-PERP"
+      "v": "Polymarket sum-to-one arbitrage",
+      "foot": "Polymarket crypto year-end bundle"
     }
   ],
   "systems": {
@@ -128,12 +128,12 @@
         "win_rate_pct": 52.9
       },
       "generated": {
-        "total_trades": 129,
-        "wins": 65,
+        "total_trades": 130,
+        "wins": 66,
         "losses": 64,
-        "profit_usd": -9.5,
-        "notional_usd": 7957.4,
-        "return_pct_sum": -9.31
+        "profit_usd": -8.97,
+        "notional_usd": 8026.07,
+        "return_pct_sum": -8.54
       },
       "cards": [
         {
@@ -148,23 +148,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "129",
+          "v": "130",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "-$9.50",
-          "foot": "50.4% generated win rate"
+          "v": "-$8.97",
+          "foot": "50.8% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "-0.07%",
-          "foot": "$7,957.40 cumulative paper notional"
+          "foot": "$8,026.07 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "146",
-          "foot": "50.7% baseline + generated outcome rate"
+          "v": "147",
+          "foot": "51.0% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026120912-3",
+      "timestamp": "2026-12-09T12:21:00.000Z",
+      "system": "PandaXPanther Prediction Bot",
+      "asset_type": "prediction contract",
+      "instrument": "Polymarket crypto year-end bundle",
+      "side": "BUY YES+NO",
+      "entry_price": 0.981,
+      "exit_price": 0.989,
+      "quantity": 70,
+      "notional_usd": 68.67,
+      "profit_loss_usd": 0.53,
+      "profit_loss_pct": 0.77,
+      "strategy": "Polymarket sum-to-one arbitrage",
+      "result": "WIN",
+      "holding_period_hours": "0.43"
+    },
     {
       "id": "2026120908-2",
       "timestamp": "2026-12-09T08:57:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Polymarket sum-to-one arbitrage",
       "result": "LOSS",
       "holding_period_hours": "1.86"
-    },
-    {
-      "id": "2026111215-4",
-      "timestamp": "2026-11-12T15:38:00.000Z",
-      "system": "PandaXPanther Prediction Bot",
-      "asset_type": "crypto prediction contract",
-      "instrument": "SOL above daily range",
-      "side": "BUY",
-      "entry_price": 0.507,
-      "exit_price": 0.516,
-      "quantity": 66,
-      "notional_usd": 33.45,
-      "profit_loss_usd": 0.6,
-      "profit_loss_pct": 1.8,
-      "strategy": "Crypto latency",
-      "result": "WIN",
-      "holding_period_hours": "2.31"
     }
   ],
   "config": {
