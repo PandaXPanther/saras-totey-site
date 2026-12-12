@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:07:03.692Z",
+  "generated_at": "2026-12-12T12:07:02.792Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2905.67,
-    "total_profit_usd": 1841.42,
-    "generated_profit_usd": 1616.78,
-    "total_trades": 613,
-    "generated_trades": 528,
+    "portfolio_value_usd": 2909.23,
+    "total_profit_usd": 1846.36,
+    "generated_profit_usd": 1621.72,
+    "total_trades": 614,
+    "generated_trades": 529,
     "win_rate_pct": 79.3,
-    "last_trade_iso": "2026-12-12T08:07:00.000Z"
+    "last_trade_iso": "2026-12-12T12:00:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,905.67",
+      "v": "$2,909.23",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,841.42",
-      "foot": "+$1,616.78 generated after baseline"
+      "v": "+$1,846.36",
+      "foot": "+$1,621.72 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "613",
-      "foot": "528 generated daily-paced trades"
+      "v": "614",
+      "foot": "529 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -68,7 +68,7 @@
     {
       "k": "Latest strategy",
       "v": "Composite-score wallet mirror",
-      "foot": "BTC-PERP"
+      "foot": "HYPE-PERP"
     }
   ],
   "systems": {
@@ -176,12 +176,12 @@
         "win_rate_pct": 100
       },
       "generated": {
-        "total_trades": 205,
-        "wins": 189,
+        "total_trades": 206,
+        "wins": 190,
         "losses": 16,
-        "profit_usd": 1377.47,
-        "notional_usd": 268415.16,
-        "return_pct_sum": 104.07
+        "profit_usd": 1382.41,
+        "notional_usd": 270249.07,
+        "return_pct_sum": 104.34
       },
       "cards": [
         {
@@ -196,28 +196,45 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "205",
+          "v": "206",
           "foot": "generated paper mirror · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$1377.47",
+          "v": "+$1382.41",
           "foot": "92.2% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+0.51%",
-          "foot": "$268,415.16 cumulative paper notional"
+          "foot": "$270,249.07 cumulative paper notional"
         },
         {
           "k": "Research + paper records",
-          "v": "225",
-          "foot": "20 ranked wallets · 205 generated paper fills"
+          "v": "226",
+          "foot": "20 ranked wallets · 206 generated paper fills"
         }
       ]
     }
   },
   "trades": [
+    {
+      "id": "2026121212-3",
+      "timestamp": "2026-12-12T12:00:00.000Z",
+      "system": "copy-trader",
+      "asset_type": "Hyperliquid perpetual",
+      "instrument": "HYPE-PERP",
+      "side": "BUY",
+      "entry_price": 26.63,
+      "exit_price": 26.71,
+      "quantity": 68.85498,
+      "notional_usd": 1833.91,
+      "profit_loss_usd": 4.94,
+      "profit_loss_pct": 0.27,
+      "strategy": "Composite-score wallet mirror",
+      "result": "WIN",
+      "holding_period_hours": "1.90"
+    },
     {
       "id": "2026121208-2",
       "timestamp": "2026-12-12T08:07:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "0.55"
-    },
-    {
-      "id": "2026111616-3",
-      "timestamp": "2026-11-16T16:55:00.000Z",
-      "system": "CounterSnipe",
-      "asset_type": "CS2 skin",
-      "instrument": "AWP | Asiimov FT",
-      "side": "BUY",
-      "entry_price": 95.29,
-      "exit_price": 97.08,
-      "quantity": 1,
-      "notional_usd": 95.29,
-      "profit_loss_usd": 1.78,
-      "profit_loss_pct": 1.87,
-      "strategy": "Sticker-adjusted CS2 skin arbitrage",
-      "result": "WIN",
-      "holding_period_hours": 210
     }
   ],
   "config": {
