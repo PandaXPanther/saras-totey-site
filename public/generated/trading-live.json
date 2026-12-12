@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:07:03.067Z",
+  "generated_at": "2026-12-12T05:07:03.864Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2900.19,
-    "total_profit_usd": 1833.81,
-    "generated_profit_usd": 1609.17,
-    "total_trades": 611,
-    "generated_trades": 526,
+    "portfolio_value_usd": 2901.03,
+    "total_profit_usd": 1834.97,
+    "generated_profit_usd": 1610.33,
+    "total_trades": 612,
+    "generated_trades": 527,
     "win_rate_pct": 79.2,
-    "last_trade_iso": "2026-12-11T18:48:00.000Z"
+    "last_trade_iso": "2026-12-12T05:00:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,900.19",
+      "v": "$2,901.03",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,833.81",
-      "foot": "+$1,609.17 generated after baseline"
+      "v": "+$1,834.97",
+      "foot": "+$1,610.33 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "611",
-      "foot": "526 generated daily-paced trades"
+      "v": "612",
+      "foot": "527 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -68,7 +68,7 @@
     {
       "k": "Latest strategy",
       "v": "Sticker-adjusted CS2 skin arbitrage",
-      "foot": "AK-47 | Redline FT"
+      "foot": "Desert Eagle | Printstream FT"
     }
   ],
   "systems": {
@@ -80,12 +80,12 @@
         "win_rate_pct": 87.5
       },
       "generated": {
-        "total_trades": 189,
-        "wins": 158,
+        "total_trades": 190,
+        "wins": 159,
         "losses": 31,
-        "profit_usd": 248.49,
-        "notional_usd": 17328.13,
-        "return_pct_sum": 237.52
+        "profit_usd": 249.65,
+        "notional_usd": 17394.63,
+        "return_pct_sum": 239.27
       },
       "cards": [
         {
@@ -100,23 +100,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "189",
+          "v": "190",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$248.49",
-          "foot": "83.6% generated win rate"
+          "v": "+$249.65",
+          "foot": "83.7% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+1.26%",
-          "foot": "$17,328.13 cumulative paper notional"
+          "foot": "$17,394.63 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "237",
-          "foot": "84.4% baseline + generated outcome rate"
+          "v": "238",
+          "foot": "84.5% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026121205-1",
+      "timestamp": "2026-12-12T05:00:00.000Z",
+      "system": "CounterSnipe",
+      "asset_type": "CS2 skin",
+      "instrument": "Desert Eagle | Printstream FT",
+      "side": "BUY",
+      "entry_price": 66.5,
+      "exit_price": 67.67,
+      "quantity": 1,
+      "notional_usd": 66.5,
+      "profit_loss_usd": 1.16,
+      "profit_loss_pct": 1.75,
+      "strategy": "Sticker-adjusted CS2 skin arbitrage",
+      "result": "WIN",
+      "holding_period_hours": 172
+    },
     {
       "id": "2026121118-4",
       "timestamp": "2026-12-11T18:48:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Sticker-adjusted CS2 skin arbitrage",
       "result": "WIN",
       "holding_period_hours": 188
-    },
-    {
-      "id": "2026111606-1",
-      "timestamp": "2026-11-16T06:03:00.000Z",
-      "system": "CounterSnipe",
-      "asset_type": "CS2 skin",
-      "instrument": "Desert Eagle | Printstream FT",
-      "side": "BUY",
-      "entry_price": 54.89,
-      "exit_price": 55.48,
-      "quantity": 1,
-      "notional_usd": 54.89,
-      "profit_loss_usd": 0.59,
-      "profit_loss_pct": 1.07,
-      "strategy": "Sticker-adjusted CS2 skin arbitrage",
-      "result": "WIN",
-      "holding_period_hours": 194
     }
   ],
   "config": {
