@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:07:03.342Z",
+  "generated_at": "2026-12-15T16:07:03.654Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,33 +31,33 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2942.05,
-    "total_profit_usd": 1890.75,
-    "generated_profit_usd": 1666.11,
-    "total_trades": 627,
-    "generated_trades": 542,
-    "win_rate_pct": 79.4,
-    "last_trade_iso": "2026-12-15T12:18:00.000Z"
+    "portfolio_value_usd": 2942.27,
+    "total_profit_usd": 1891.05,
+    "generated_profit_usd": 1666.41,
+    "total_trades": 628,
+    "generated_trades": 543,
+    "win_rate_pct": 79.5,
+    "last_trade_iso": "2026-12-15T15:52:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,942.05",
+      "v": "$2,942.27",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,890.75",
-      "foot": "+$1,666.11 generated after baseline"
+      "v": "+$1,891.05",
+      "foot": "+$1,666.41 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "627",
-      "foot": "542 generated daily-paced trades"
+      "v": "628",
+      "foot": "543 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "79.4%",
+      "v": "79.5%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Composite-score wallet mirror",
-      "foot": "BTC-PERP"
+      "v": "Sports contract-line value NO-only",
+      "foot": "Kalshi Fed decision NO"
     }
   ],
   "systems": {
@@ -128,12 +128,12 @@
         "win_rate_pct": 52.9
       },
       "generated": {
-        "total_trades": 136,
-        "wins": 69,
+        "total_trades": 137,
+        "wins": 70,
         "losses": 67,
-        "profit_usd": -10.62,
-        "notional_usd": 8384.37,
-        "return_pct_sum": -12.53
+        "profit_usd": -10.32,
+        "notional_usd": 8409.84,
+        "return_pct_sum": -11.34
       },
       "cards": [
         {
@@ -148,23 +148,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "136",
+          "v": "137",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "-$10.62",
-          "foot": "50.7% generated win rate"
+          "v": "-$10.32",
+          "foot": "51.1% generated win rate"
         },
         {
           "k": "Average generated return",
-          "v": "-0.09%",
-          "foot": "$8,384.37 cumulative paper notional"
+          "v": "-0.08%",
+          "foot": "$8,409.84 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "153",
-          "foot": "51.0% baseline + generated outcome rate"
+          "v": "154",
+          "foot": "51.3% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026121515-4",
+      "timestamp": "2026-12-15T15:52:00.000Z",
+      "system": "PandaXPanther Prediction Bot",
+      "asset_type": "prediction contract",
+      "instrument": "Kalshi Fed decision NO",
+      "side": "BUY NO",
+      "entry_price": 0.411,
+      "exit_price": 0.416,
+      "quantity": 62,
+      "notional_usd": 25.47,
+      "profit_loss_usd": 0.3,
+      "profit_loss_pct": 1.19,
+      "strategy": "Sports contract-line value NO-only",
+      "result": "WIN",
+      "holding_period_hours": "0.81"
+    },
     {
       "id": "2026121512-3",
       "timestamp": "2026-12-15T12:18:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Crypto latency",
       "result": "WIN",
       "holding_period_hours": "1.28"
-    },
-    {
-      "id": "2026112015-4",
-      "timestamp": "2026-11-20T15:32:00.000Z",
-      "system": "copy-trader",
-      "asset_type": "Hyperliquid perpetual",
-      "instrument": "SOL-PERP",
-      "side": "BUY",
-      "entry_price": 206.06,
-      "exit_price": 207.39,
-      "quantity": 6.65472,
-      "notional_usd": 1371.29,
-      "profit_loss_usd": 8.84,
-      "profit_loss_pct": 0.65,
-      "strategy": "Composite-score wallet mirror",
-      "result": "WIN",
-      "holding_period_hours": "1.23"
     }
   ],
   "config": {
