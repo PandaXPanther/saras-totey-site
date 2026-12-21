@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:07:02.763Z",
+  "generated_at": "2026-12-21T19:07:03.409Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2980.71,
-    "total_profit_usd": 1942.86,
-    "generated_profit_usd": 1718.22,
-    "total_trades": 654,
-    "generated_trades": 569,
+    "portfolio_value_usd": 2981.28,
+    "total_profit_usd": 1943.65,
+    "generated_profit_usd": 1719.01,
+    "total_trades": 655,
+    "generated_trades": 570,
     "win_rate_pct": 79.4,
-    "last_trade_iso": "2026-12-21T15:36:00.000Z"
+    "last_trade_iso": "2026-12-21T18:47:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,980.71",
+      "v": "$2,981.28",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,942.86",
-      "foot": "+$1,718.22 generated after baseline"
+      "v": "+$1,943.65",
+      "foot": "+$1,719.01 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "654",
-      "foot": "569 generated daily-paced trades"
+      "v": "655",
+      "foot": "570 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -128,12 +128,12 @@
         "win_rate_pct": 52.9
       },
       "generated": {
-        "total_trades": 144,
-        "wins": 73,
+        "total_trades": 145,
+        "wins": 74,
         "losses": 71,
-        "profit_usd": -9.8,
-        "notional_usd": 8814,
-        "return_pct_sum": -10.6
+        "profit_usd": -9.01,
+        "notional_usd": 8906.43,
+        "return_pct_sum": -9.74
       },
       "cards": [
         {
@@ -148,23 +148,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "144",
+          "v": "145",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "-$9.80",
-          "foot": "50.7% generated win rate"
+          "v": "-$9.01",
+          "foot": "51.0% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "-0.07%",
-          "foot": "$8,814.00 cumulative paper notional"
+          "foot": "$8,906.43 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "161",
-          "foot": "50.9% baseline + generated outcome rate"
+          "v": "162",
+          "foot": "51.2% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026122118-5",
+      "timestamp": "2026-12-21T18:47:00.000Z",
+      "system": "PandaXPanther Prediction Bot",
+      "asset_type": "prediction contract",
+      "instrument": "Polymarket crypto year-end bundle",
+      "side": "BUY YES+NO",
+      "entry_price": 0.963,
+      "exit_price": 0.971,
+      "quantity": 96,
+      "notional_usd": 92.43,
+      "profit_loss_usd": 0.79,
+      "profit_loss_pct": 0.86,
+      "strategy": "Polymarket sum-to-one arbitrage",
+      "result": "WIN",
+      "holding_period_hours": "1.34"
+    },
     {
       "id": "2026122115-4",
       "timestamp": "2026-12-21T15:36:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "2.06"
-    },
-    {
-      "id": "2026112811-3",
-      "timestamp": "2026-11-28T11:41:00.000Z",
-      "system": "PandaXPanther Prediction Bot",
-      "asset_type": "crypto prediction contract",
-      "instrument": "ETH above weekly range",
-      "side": "BUY",
-      "entry_price": 0.367,
-      "exit_price": 0.369,
-      "quantity": 144,
-      "notional_usd": 52.88,
-      "profit_loss_usd": 0.22,
-      "profit_loss_pct": 0.42,
-      "strategy": "Crypto latency",
-      "result": "WIN",
-      "holding_period_hours": "1.89"
     }
   ],
   "config": {
