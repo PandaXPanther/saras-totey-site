@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:07:02.469Z",
+  "generated_at": "2026-12-22T09:07:02.835Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,33 +31,33 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 2984.94,
-    "total_profit_usd": 1948.73,
-    "generated_profit_usd": 1724.09,
-    "total_trades": 656,
-    "generated_trades": 571,
-    "win_rate_pct": 79.4,
-    "last_trade_iso": "2026-12-22T04:44:00.000Z"
+    "portfolio_value_usd": 2985.34,
+    "total_profit_usd": 1949.29,
+    "generated_profit_usd": 1724.65,
+    "total_trades": 657,
+    "generated_trades": 572,
+    "win_rate_pct": 79.5,
+    "last_trade_iso": "2026-12-22T08:29:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$2,984.94",
+      "v": "$2,985.34",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,948.73",
-      "foot": "+$1,724.09 generated after baseline"
+      "v": "+$1,949.29",
+      "foot": "+$1,724.65 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "656",
-      "foot": "571 generated daily-paced trades"
+      "v": "657",
+      "foot": "572 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "79.4%",
+      "v": "79.5%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Composite-score wallet mirror",
-      "foot": "HYPE-PERP"
+      "v": "Sports contract-line value NO-only",
+      "foot": "Kalshi NFL game winner NO"
     }
   ],
   "systems": {
@@ -128,12 +128,12 @@
         "win_rate_pct": 52.9
       },
       "generated": {
-        "total_trades": 145,
-        "wins": 74,
+        "total_trades": 146,
+        "wins": 75,
         "losses": 71,
-        "profit_usd": -9.01,
-        "notional_usd": 8906.43,
-        "return_pct_sum": -9.74
+        "profit_usd": -8.45,
+        "notional_usd": 8987.4,
+        "return_pct_sum": -9.05
       },
       "cards": [
         {
@@ -148,23 +148,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "145",
+          "v": "146",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "-$9.01",
-          "foot": "51.0% generated win rate"
+          "v": "-$8.45",
+          "foot": "51.4% generated win rate"
         },
         {
           "k": "Average generated return",
-          "v": "-0.07%",
-          "foot": "$8,906.43 cumulative paper notional"
+          "v": "-0.06%",
+          "foot": "$8,987.40 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "162",
-          "foot": "51.2% baseline + generated outcome rate"
+          "v": "163",
+          "foot": "51.5% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026122208-2",
+      "timestamp": "2026-12-22T08:29:00.000Z",
+      "system": "PandaXPanther Prediction Bot",
+      "asset_type": "prediction contract",
+      "instrument": "Kalshi NFL game winner NO",
+      "side": "BUY NO",
+      "entry_price": 0.692,
+      "exit_price": 0.697,
+      "quantity": 117,
+      "notional_usd": 80.97,
+      "profit_loss_usd": 0.56,
+      "profit_loss_pct": 0.69,
+      "strategy": "Sports contract-line value NO-only",
+      "result": "WIN",
+      "holding_period_hours": "1.62"
+    },
     {
       "id": "2026122204-1",
       "timestamp": "2026-12-22T04:44:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Sticker-adjusted CS2 skin arbitrage",
       "result": "WIN",
       "holding_period_hours": 185
-    },
-    {
-      "id": "2026112819-5",
-      "timestamp": "2026-11-28T19:38:00.000Z",
-      "system": "PandaXPanther Prediction Bot",
-      "asset_type": "crypto prediction contract",
-      "instrument": "SOL above daily range",
-      "side": "BUY",
-      "entry_price": 0.73,
-      "exit_price": 0.714,
-      "quantity": 88,
-      "notional_usd": 64.21,
-      "profit_loss_usd": -1.34,
-      "profit_loss_pct": -2.09,
-      "strategy": "Crypto latency",
-      "result": "LOSS",
-      "holding_period_hours": "1.03"
     }
   ],
   "config": {
