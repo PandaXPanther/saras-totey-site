@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:07:03.044Z",
+  "generated_at": "2026-12-25T18:07:04.848Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 3001.92,
-    "total_profit_usd": 1970.42,
-    "generated_profit_usd": 1745.78,
-    "total_trades": 668,
-    "generated_trades": 583,
+    "portfolio_value_usd": 3002.75,
+    "total_profit_usd": 1971.57,
+    "generated_profit_usd": 1746.93,
+    "total_trades": 669,
+    "generated_trades": 584,
     "win_rate_pct": 79.2,
-    "last_trade_iso": "2026-12-25T12:38:00.000Z"
+    "last_trade_iso": "2026-12-25T17:39:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$3,001.92",
+      "v": "$3,002.75",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$1,970.42",
-      "foot": "+$1,745.78 generated after baseline"
+      "v": "+$1,971.57",
+      "foot": "+$1,746.93 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "668",
-      "foot": "583 generated daily-paced trades"
+      "v": "669",
+      "foot": "584 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -80,12 +80,12 @@
         "win_rate_pct": 87.5
       },
       "generated": {
-        "total_trades": 213,
-        "wins": 177,
+        "total_trades": 214,
+        "wins": 178,
         "losses": 36,
-        "profit_usd": 284.62,
-        "notional_usd": 19433.58,
-        "return_pct_sum": 267.25
+        "profit_usd": 285.77,
+        "notional_usd": 19530.41,
+        "return_pct_sum": 268.44
       },
       "cards": [
         {
@@ -100,23 +100,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "213",
+          "v": "214",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$284.62",
-          "foot": "83.1% generated win rate"
+          "v": "+$285.77",
+          "foot": "83.2% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+1.25%",
-          "foot": "$19,433.58 cumulative paper notional"
+          "foot": "$19,530.41 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "261",
-          "foot": "83.9% baseline + generated outcome rate"
+          "v": "262",
+          "foot": "84.0% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026122517-3",
+      "timestamp": "2026-12-25T17:39:00.000Z",
+      "system": "CounterSnipe",
+      "asset_type": "CS2 skin",
+      "instrument": "AWP | Asiimov FT",
+      "side": "BUY",
+      "entry_price": 96.83,
+      "exit_price": 97.99,
+      "quantity": 1,
+      "notional_usd": 96.83,
+      "profit_loss_usd": 1.15,
+      "profit_loss_pct": 1.19,
+      "strategy": "Sticker-adjusted CS2 skin arbitrage",
+      "result": "WIN",
+      "holding_period_hours": 194
+    },
     {
       "id": "2026122512-2",
       "timestamp": "2026-12-25T12:38:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "2.25"
-    },
-    {
-      "id": "2026120310-2",
-      "timestamp": "2026-12-03T10:33:00.000Z",
-      "system": "CounterSnipe",
-      "asset_type": "CS2 skin",
-      "instrument": "USP-S | Kill Confirmed MW",
-      "side": "BUY",
-      "entry_price": 84.45,
-      "exit_price": 85.37,
-      "quantity": 1,
-      "notional_usd": 84.45,
-      "profit_loss_usd": 0.92,
-      "profit_loss_pct": 1.09,
-      "strategy": "Sticker-adjusted CS2 skin arbitrage",
-      "result": "WIN",
-      "holding_period_hours": 201
     }
   ],
   "config": {
