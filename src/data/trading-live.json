@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:07:02.740Z",
+  "generated_at": "2026-12-30T05:07:03.121Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 3043.05,
-    "total_profit_usd": 2020.89,
-    "generated_profit_usd": 1796.25,
-    "total_trades": 683,
-    "generated_trades": 598,
+    "portfolio_value_usd": 3045.93,
+    "total_profit_usd": 2024.89,
+    "generated_profit_usd": 1800.25,
+    "total_trades": 684,
+    "generated_trades": 599,
     "win_rate_pct": 79.4,
-    "last_trade_iso": "2026-12-29T15:49:00.000Z"
+    "last_trade_iso": "2026-12-30T04:33:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$3,043.05",
+      "v": "$3,045.93",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$2,020.89",
-      "foot": "+$1,796.25 generated after baseline"
+      "v": "+$2,024.89",
+      "foot": "+$1,800.25 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "683",
-      "foot": "598 generated daily-paced trades"
+      "v": "684",
+      "foot": "599 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Composite-score wallet mirror",
-      "foot": "HYPE-PERP"
+      "v": "Sticker-adjusted CS2 skin arbitrage",
+      "foot": "M4A1-S | Printstream MW"
     }
   ],
   "systems": {
@@ -80,12 +80,12 @@
         "win_rate_pct": 87.5
       },
       "generated": {
-        "total_trades": 217,
-        "wins": 181,
+        "total_trades": 218,
+        "wins": 182,
         "losses": 36,
-        "profit_usd": 288.78,
-        "notional_usd": 19737.99,
-        "return_pct_sum": 272.91
+        "profit_usd": 292.78,
+        "notional_usd": 19960.6,
+        "return_pct_sum": 274.71
       },
       "cards": [
         {
@@ -100,22 +100,22 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "217",
+          "v": "218",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$288.78",
-          "foot": "83.4% generated win rate"
+          "v": "+$292.78",
+          "foot": "83.5% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+1.26%",
-          "foot": "$19,737.99 cumulative paper notional"
+          "foot": "$19,960.60 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "265",
+          "v": "266",
           "foot": "84.2% baseline + generated outcome rate"
         }
       ]
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026123004-1",
+      "timestamp": "2026-12-30T04:33:00.000Z",
+      "system": "CounterSnipe",
+      "asset_type": "CS2 skin",
+      "instrument": "M4A1-S | Printstream MW",
+      "side": "BUY",
+      "entry_price": 222.61,
+      "exit_price": 226.61,
+      "quantity": 1,
+      "notional_usd": 222.61,
+      "profit_loss_usd": 4,
+      "profit_loss_pct": 1.8,
+      "strategy": "Sticker-adjusted CS2 skin arbitrage",
+      "result": "WIN",
+      "holding_period_hours": 210
+    },
     {
       "id": "2026122915-2",
       "timestamp": "2026-12-29T15:49:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Sports contract-line value NO-only",
       "result": "LOSS",
       "holding_period_hours": "1.33"
-    },
-    {
-      "id": "2026120805-1",
-      "timestamp": "2026-12-08T05:58:00.000Z",
-      "system": "copy-trader",
-      "asset_type": "Hyperliquid perpetual",
-      "instrument": "HYPE-PERP",
-      "side": "BUY",
-      "entry_price": 35.45,
-      "exit_price": 35.67,
-      "quantity": 59.88616,
-      "notional_usd": 2123.03,
-      "profit_loss_usd": 13.36,
-      "profit_loss_pct": 0.63,
-      "strategy": "Composite-score wallet mirror",
-      "result": "WIN",
-      "holding_period_hours": "0.43"
     }
   ],
   "config": {
