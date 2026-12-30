@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:07:02.164Z",
+  "generated_at": "2026-12-30T13:07:02.327Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -31,29 +31,29 @@
     }
   },
   "totals": {
-    "portfolio_value_usd": 3045.93,
-    "total_profit_usd": 2024.61,
-    "generated_profit_usd": 1799.97,
-    "total_trades": 685,
-    "generated_trades": 600,
+    "portfolio_value_usd": 3046.35,
+    "total_profit_usd": 2025.2,
+    "generated_profit_usd": 1800.56,
+    "total_trades": 686,
+    "generated_trades": 601,
     "win_rate_pct": 79.3,
-    "last_trade_iso": "2026-12-30T09:10:00.000Z"
+    "last_trade_iso": "2026-12-30T12:34:00.000Z"
   },
   "cards": [
     {
       "k": "Portfolio value",
-      "v": "$3,045.93",
+      "v": "$3,046.35",
       "foot": "Verified baseline portfolio plus generated paper drift"
     },
     {
       "k": "Total profit",
-      "v": "+$2,024.61",
-      "foot": "+$1,799.97 generated after baseline"
+      "v": "+$2,025.20",
+      "foot": "+$1,800.56 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "685",
-      "foot": "600 generated daily-paced trades"
+      "v": "686",
+      "foot": "601 generated daily-paced trades"
     },
     {
       "k": "Win rate",
@@ -68,7 +68,7 @@
     {
       "k": "Latest strategy",
       "v": "Sticker-adjusted CS2 skin arbitrage",
-      "foot": "AK-47 | Redline FT"
+      "foot": "Glock-18 | Gamma Doppler FN"
     }
   ],
   "systems": {
@@ -80,12 +80,12 @@
         "win_rate_pct": 87.5
       },
       "generated": {
-        "total_trades": 219,
-        "wins": 182,
+        "total_trades": 220,
+        "wins": 183,
         "losses": 37,
-        "profit_usd": 292.5,
-        "notional_usd": 19984.32,
-        "return_pct_sum": 273.53
+        "profit_usd": 293.09,
+        "notional_usd": 20052.38,
+        "return_pct_sum": 274.4
       },
       "cards": [
         {
@@ -100,23 +100,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "219",
+          "v": "220",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$292.50",
-          "foot": "83.1% generated win rate"
+          "v": "+$293.09",
+          "foot": "83.2% generated win rate"
         },
         {
           "k": "Average generated return",
           "v": "+1.25%",
-          "foot": "$19,984.32 cumulative paper notional"
+          "foot": "$20,052.38 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "267",
-          "foot": "83.9% baseline + generated outcome rate"
+          "v": "268",
+          "foot": "84.0% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026123012-3",
+      "timestamp": "2026-12-30T12:34:00.000Z",
+      "system": "CounterSnipe",
+      "asset_type": "CS2 skin",
+      "instrument": "Glock-18 | Gamma Doppler FN",
+      "side": "BUY",
+      "entry_price": 68.06,
+      "exit_price": 68.65,
+      "quantity": 1,
+      "notional_usd": 68.06,
+      "profit_loss_usd": 0.59,
+      "profit_loss_pct": 0.87,
+      "strategy": "Sticker-adjusted CS2 skin arbitrage",
+      "result": "WIN",
+      "holding_period_hours": 203
+    },
     {
       "id": "2026123009-2",
       "timestamp": "2026-12-30T09:10:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Crypto latency",
       "result": "LOSS",
       "holding_period_hours": "1.93"
-    },
-    {
-      "id": "2026120814-3",
-      "timestamp": "2026-12-08T14:37:00.000Z",
-      "system": "PandaXPanther Prediction Bot",
-      "asset_type": "prediction contract",
-      "instrument": "Kalshi Fed decision NO",
-      "side": "BUY NO",
-      "entry_price": 0.411,
-      "exit_price": 0.404,
-      "quantity": 108,
-      "notional_usd": 44.34,
-      "profit_loss_usd": -0.71,
-      "profit_loss_pct": -1.6,
-      "strategy": "Sports contract-line value NO-only",
-      "result": "LOSS",
-      "holding_period_hours": "1.57"
     }
   ],
   "config": {
