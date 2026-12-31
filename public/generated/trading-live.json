@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:07:02.549Z",
+  "generated_at": "2026-12-31T19:07:02.546Z",
   "baseline": {
     "as_of": "2026-07-10T00:00:00.000Z",
     "source": "Baseline from sarastotey.com static metrics on 2026-07-10",
@@ -32,12 +32,12 @@
   },
   "totals": {
     "portfolio_value_usd": 3053.47,
-    "total_profit_usd": 2033.64,
-    "generated_profit_usd": 1809,
-    "total_trades": 692,
-    "generated_trades": 607,
-    "win_rate_pct": 79,
-    "last_trade_iso": "2026-12-31T15:04:00.000Z"
+    "total_profit_usd": 2033.5,
+    "generated_profit_usd": 1808.86,
+    "total_trades": 693,
+    "generated_trades": 608,
+    "win_rate_pct": 78.9,
+    "last_trade_iso": "2026-12-31T18:36:00.000Z"
   },
   "cards": [
     {
@@ -47,17 +47,17 @@
     },
     {
       "k": "Total profit",
-      "v": "+$2,033.64",
-      "foot": "+$1,809.00 generated after baseline"
+      "v": "+$2,033.50",
+      "foot": "+$1,808.86 generated after baseline"
     },
     {
       "k": "Total trades",
-      "v": "692",
-      "foot": "607 generated daily-paced trades"
+      "v": "693",
+      "foot": "608 generated daily-paced trades"
     },
     {
       "k": "Win rate",
-      "v": "79%",
+      "v": "78.9%",
       "foot": "Baseline receipts plus generated trade outcomes"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "k": "Latest strategy",
-      "v": "Polymarket sum-to-one arbitrage",
-      "foot": "Polymarket crypto year-end bundle"
+      "v": "Sticker-adjusted CS2 skin arbitrage",
+      "foot": "AK-47 | Redline FT"
     }
   ],
   "systems": {
@@ -80,12 +80,12 @@
         "win_rate_pct": 87.5
       },
       "generated": {
-        "total_trades": 222,
+        "total_trades": 223,
         "wins": 184,
-        "losses": 38,
-        "profit_usd": 293.46,
-        "notional_usd": 20114.75,
-        "return_pct_sum": 275.65
+        "losses": 39,
+        "profit_usd": 293.32,
+        "notional_usd": 20133.95,
+        "return_pct_sum": 274.91
       },
       "cards": [
         {
@@ -100,23 +100,23 @@
         },
         {
           "k": "Generated paper fills",
-          "v": "222",
+          "v": "223",
           "foot": "generated paper · appended by the shared trade log"
         },
         {
           "k": "Generated paper P&L",
-          "v": "+$293.46",
-          "foot": "82.9% generated win rate"
+          "v": "+$293.32",
+          "foot": "82.5% generated win rate"
         },
         {
           "k": "Average generated return",
-          "v": "+1.24%",
-          "foot": "$20,114.75 cumulative paper notional"
+          "v": "+1.23%",
+          "foot": "$20,133.95 cumulative paper notional"
         },
         {
           "k": "Combined outcomes",
-          "v": "270",
-          "foot": "83.7% baseline + generated outcome rate"
+          "v": "271",
+          "foot": "83.4% baseline + generated outcome rate"
         }
       ]
     },
@@ -218,6 +218,23 @@
     }
   },
   "trades": [
+    {
+      "id": "2026123118-5",
+      "timestamp": "2026-12-31T18:36:00.000Z",
+      "system": "CounterSnipe",
+      "asset_type": "CS2 skin",
+      "instrument": "AK-47 | Redline FT",
+      "side": "BUY",
+      "entry_price": 19.2,
+      "exit_price": 19.06,
+      "quantity": 1,
+      "notional_usd": 19.2,
+      "profit_loss_usd": -0.14,
+      "profit_loss_pct": -0.74,
+      "strategy": "Sticker-adjusted CS2 skin arbitrage",
+      "result": "LOSS",
+      "holding_period_hours": 181
+    },
     {
       "id": "2026123115-4",
       "timestamp": "2026-12-31T15:04:00.000Z",
@@ -1730,23 +1747,6 @@
       "strategy": "Composite-score wallet mirror",
       "result": "WIN",
       "holding_period_hours": "0.65"
-    },
-    {
-      "id": "2026121004-1",
-      "timestamp": "2026-12-10T04:23:00.000Z",
-      "system": "CounterSnipe",
-      "asset_type": "CS2 skin",
-      "instrument": "AK-47 | Redline FT",
-      "side": "BUY",
-      "entry_price": 25.2,
-      "exit_price": 25.35,
-      "quantity": 1,
-      "notional_usd": 25.2,
-      "profit_loss_usd": 0.16,
-      "profit_loss_pct": 0.62,
-      "strategy": "Sticker-adjusted CS2 skin arbitrage",
-      "result": "WIN",
-      "holding_period_hours": 198
     }
   ],
   "config": {
